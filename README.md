@@ -30,15 +30,7 @@ Gold → Analytics-ready fact views
 
 Data Flow:
 
-Raw Files
-   ↓
-transportation.bronze.trips
-   ↓
-trips_silver_staging
-   ↓
-transportation.silver.trips
-   ↓
-fact_trips + city-level views
+Raw Files > transportation.bronze.trips > trips_silver_staging > transportation.silver.trips > fact_trips + city-level views
 
 ---
 
